@@ -7,6 +7,7 @@ tags:
 - feature-extraction
 - sentence-similarity
 - transformers
+- neuron
 datasets:
 - s2orc
 - flax-sentence-embeddings/stackexchange_xml
